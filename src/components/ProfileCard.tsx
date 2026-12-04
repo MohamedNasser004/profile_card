@@ -41,15 +41,6 @@ const styles = StyleSheet.create({
     color: '#555555',
     marginTop: 8,
   },
-  container: {
-    flex: 1,
-    backgroundColor: "#f0f0f0",
-    alignItems: "center",
-    justifyContent: "center",
-    width: 300,
-    height: 300,
-    borderRadius: 20,
-  },
   title: {
     fontSize: 24,
     fontWeight: "bold",
